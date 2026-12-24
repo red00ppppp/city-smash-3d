@@ -1,0 +1,6 @@
+{
+  "name": "City Smash 3D",
+  "description": "An open-world 3D mobile destruction game featuring destructible buildings, 5 customizable vehicles, garage upgrades, traffic, day/night lighting, missions, and Arabic/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

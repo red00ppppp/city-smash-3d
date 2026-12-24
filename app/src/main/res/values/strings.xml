@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">City Smash 3D</string>
+    <string name="cd_toggle_day_night">Toggle day and night lighting</string>
+    <string name="cd_switch_camera">Switch camera angle</string>
+    <string name="cd_pause_game">Pause game</string>
+    <string name="cd_close_panel">Close panel</string>
+    <string name="cd_select_color">Select car paint color</string>
+    <string name="cd_joystick">Steering joystick</string>
+</resources>
